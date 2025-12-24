@@ -12280,11 +12280,17 @@ section {
   display: flex;
 }
 
+#about .skill-icons-wrapper {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  display: flex;
+}
+
 #about .img-wrapper {
   width: 48px;
   background-color: #fff;
   border-radius: 11px;
-  margin-left: .5em;
 }
 
 @media (max-width: 37.5em) {
